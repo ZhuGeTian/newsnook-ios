@@ -1,0 +1,22 @@
+docs/superpowers/plans/2026-08-04-ios-cloud-port.md
+  s_893c5a9f5236b1::t_3609e0299a3178 1-254,257-289,291-549,551-847,849-870
+  s_893c5a9f5236b1::t_b8afddfe6f2f97 255-256,290,550,848
+docs/superpowers/specs/2026-08-04-ios-cloud-port-design.md
+  s_893c5a9f5236b1::t_43bd615277b059 29,132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "667562c299e595f7956a3583e532ea3073a8e6d8",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "lidangjuanyan.0815 <lidangjuanyan.0815@jd.com>"
+    }
+  }
+}
