@@ -1,0 +1,34 @@
+ios/App/App.xcodeproj/project.pbxproj
+  s_893c5a9f5236b1::t_ab6cd5b0545980 14-15,33-34,71-72,165-166
+scripts/device-media-controls.test.ts
+  s_893c5a9f5236b1::t_86b6a9664288f6 1-11
+ios/App/App/Base.lproj/Main.storyboard
+  s_893c5a9f5236b1::t_ab6cd5b0545980 14
+src/lib/deviceMediaControls.ts
+  s_893c5a9f5236b1::t_86b6a9664288f6 38-41,54,77,80,85
+scripts/ios-native-plugin.test.mjs
+  s_893c5a9f5236b1::t_6526ce4f71ca4c 1-28
+package.json
+  s_893c5a9f5236b1::t_86b6a9664288f6 34
+  s_893c5a9f5236b1::t_6526ce4f71ca4c 33
+ios/App/App/DeviceMediaControlsPlugin.swift
+  s_893c5a9f5236b1::t_ab6cd5b0545980 1-121
+ios/App/App/MainViewController.swift
+  s_893c5a9f5236b1::t_ab6cd5b0545980 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "523c9a150821c820204ed6ed8896ac5c028ffc91",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "lidangjuanyan.0815 <lidangjuanyan.0815@jd.com>"
+    }
+  }
+}
