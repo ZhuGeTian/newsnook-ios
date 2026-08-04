@@ -1,0 +1,30 @@
+scripts/generate-ios-assets.mjs
+  s_893c5a9f5236b1::t_6cce44dadd5ccb 1-46
+scripts/ios-project.test.mjs
+  s_893c5a9f5236b1::t_0fa59ce78f4a2f 1-40
+ios/App/App.xcodeproj/project.pbxproj
+  s_893c5a9f5236b1::t_6cce44dadd5ccb 306,308,328-329
+ios/App/App/Info.plist
+  s_893c5a9f5236b1::t_6cce44dadd5ccb 27-64
+package.json
+  s_893c5a9f5236b1::t_0fa59ce78f4a2f 32
+  s_893c5a9f5236b1::t_6cce44dadd5ccb 46-47
+ios/App/App/Base.lproj/LaunchScreen.storyboard
+  s_893c5a9f5236b1::t_6cce44dadd5ccb 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "6b5a52506332e263cf7f5a641880c3b981c02e1c",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "lidangjuanyan.0815 <lidangjuanyan.0815@jd.com>"
+    }
+  }
+}
