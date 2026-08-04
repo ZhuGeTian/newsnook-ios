@@ -1,0 +1,26 @@
+src/BootstrapRoot.tsx
+  s_893c5a9f5236b1::t_120279f6152061 8,18-21
+src/lib/nativePlatform.ts
+  s_893c5a9f5236b1::t_120279f6152061 1-3
+package.json
+  s_893c5a9f5236b1::t_3d8c3aa0ab0b0a 31
+scripts/native-platform.test.ts
+  s_893c5a9f5236b1::t_3d8c3aa0ab0b0a 2,10-13
+  s_893c5a9f5236b1::t_64731e6094928f 1,3-9,14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "267debcc80e32938acf8611576fe8e998e658528",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "lidangjuanyan.0815 <lidangjuanyan.0815@jd.com>"
+    }
+  }
+}
