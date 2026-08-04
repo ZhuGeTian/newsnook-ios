@@ -1,0 +1,20 @@
+docs/superpowers/specs/2026-08-04-ios-cloud-port-design.md
+  s_893c5a9f5236b1::t_e415dd0d74a570 1-85,87-103,105-139
+  s_893c5a9f5236b1::t_ec49196f6b250c 86,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "f2bb767512f4eed5ca68789de5857f1c5ce0e37b",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "lidangjuanyan.0815 <lidangjuanyan.0815@jd.com>"
+    }
+  }
+}
