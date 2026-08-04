@@ -1,0 +1,41 @@
+ios/App/App.xcodeproj/project.pbxproj
+  s_893c5a9f5236b1::t_01abe478516cb3 16,36,79,157
+docs/superpowers/specs/2026-08-04-ios-cloud-port-design.md
+  s_893c5a9f5236b1::t_86b6a9664288f6 86
+  s_893c5a9f5236b1::t_877246c43ac30a 116,118
+docs/ios-build.md
+  s_893c5a9f5236b1::t_9e9e20ee515628 1-20,23-60,65-74
+  s_893c5a9f5236b1::t_01abe478516cb3 61-64
+  s_893c5a9f5236b1::t_86b6a9664288f6 75-78
+  s_893c5a9f5236b1::t_877246c43ac30a 21-22
+scripts/ios-project.test.mjs
+  s_893c5a9f5236b1::t_57ef768fdf03b0 2,39-54,71-89
+  s_893c5a9f5236b1::t_01abe478516cb3 21,23-37
+  s_893c5a9f5236b1::t_5defabbef8d6c4 90-91
+  s_893c5a9f5236b1::t_06d7c18da08c73 38
+README.md
+  s_893c5a9f5236b1::t_1071683d585d98 108
+  s_893c5a9f5236b1::t_9e9e20ee515628 105-107
+  s_893c5a9f5236b1::t_f06dfc212a430b 3
+ios/App/App/PrivacyInfo.xcprivacy
+  s_893c5a9f5236b1::t_01abe478516cb3 1-25
+docs/superpowers/plans/2026-08-04-ios-cloud-port.md
+  s_893c5a9f5236b1::t_877246c43ac30a 7,28
+  s_893c5a9f5236b1::t_57ef768fdf03b0 433-434,440,827-830,834
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "abeb2e85adc9653373d3e0de9fba74b72ab855b1",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
