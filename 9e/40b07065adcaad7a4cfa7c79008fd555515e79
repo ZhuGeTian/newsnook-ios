@@ -1,0 +1,54 @@
+scripts/ios-platform.test.mjs
+  s_893c5a9f5236b1::t_a07a00a8920bf6 1-22
+package.json
+  s_893c5a9f5236b1::t_23bf8ec2ca5e0e 43-46,55
+  s_893c5a9f5236b1::t_a07a00a8920bf6 30
+ios/.gitignore
+  s_893c5a9f5236b1::t_0bc0a1b170431e 1-13
+ios/App/App.xcodeproj/project.pbxproj
+  s_893c5a9f5236b1::t_018322993c8d96 1-376
+ios/App/App.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  s_893c5a9f5236b1::t_e12d7d2998a67f 1-8
+ios/App/App/AppDelegate.swift
+  s_893c5a9f5236b1::t_353a9a5afebf7b 1-49
+ios/App/App/Assets.xcassets/AppIcon.appiconset/Contents.json
+  s_893c5a9f5236b1::t_aff218c0d496e8 1-14
+ios/App/App/Assets.xcassets/Contents.json
+  s_893c5a9f5236b1::t_e791137cd23563 1-6
+ios/App/App/Assets.xcassets/Splash.imageset/Contents.json
+  s_893c5a9f5236b1::t_3a42a9e29bb391 1-23
+ios/App/App/Base.lproj/LaunchScreen.storyboard
+  s_893c5a9f5236b1::t_9f756798c602ea 1-32
+ios/App/App/Base.lproj/Main.storyboard
+  s_893c5a9f5236b1::t_94b3f36f982bae 1-19
+ios/App/App/Info.plist
+  s_893c5a9f5236b1::t_0f05ff85565028 1-51
+ios/App/CapApp-SPM/.gitignore
+  s_893c5a9f5236b1::t_2532f34cdef36c 1-9
+ios/App/CapApp-SPM/Package.swift
+  s_893c5a9f5236b1::t_790070f9daed90 1-39
+ios/App/CapApp-SPM/README.md
+  s_893c5a9f5236b1::t_4c8fe964d36b2c 1-5
+ios/App/CapApp-SPM/Sources/CapApp-SPM/CapApp-SPM.swift
+  s_893c5a9f5236b1::t_b0121160910456 1
+ios/debug.xcconfig
+  s_893c5a9f5236b1::t_c69d61864a070e 1
+package-lock.json
+  s_893c5a9f5236b1::t_87fd8b6a1351c8 17,575-583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "9e40b07065adcaad7a4cfa7c79008fd555515e79",
+  "prompts": {},
+  "sessions": {
+    "s_893c5a9f5236b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fccbf-c8ab-7682-8464-ebc121c9576f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "lidangjuanyan.0815 <lidangjuanyan.0815@jd.com>"
+    }
+  }
+}
